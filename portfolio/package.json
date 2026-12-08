@@ -1,0 +1,1 @@
+{"name":"omar-game-portfolio","private":true,"type":"module","scripts":{"build":"node src/build.mjs","start":"node src/serve.mjs"}}
