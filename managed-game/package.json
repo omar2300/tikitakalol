@@ -1,0 +1,12 @@
+{
+  "name":"tikitakalol-live",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=24"},
+  "scripts":{
+    "build":"node server/build.mjs",
+    "start":"node server/build.mjs && node server/start.mjs",
+    "test":"node --test tests/multiplayer.test.mjs",
+    "deploy":"npx --yes wrangler@4 d1 migrations apply DB --remote && npx --yes wrangler@4 deploy"
+  }
+}

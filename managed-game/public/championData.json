@@ -1,0 +1,1168 @@
+{
+  "championData": {
+    "Aatrox": [
+      {
+        "region": "Darkin",
+        "lane": "Toplane"
+      }
+    ],
+    "Ahri": [
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      }
+    ],
+    "Akali": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      }
+    ],
+    "Akshan": [
+      {
+        "region": "Shurima",
+        "lane": "Midlane"
+      }
+    ],
+    "Alistar": [
+      {
+        "region": "?",
+        "lane": "Support"
+      }
+    ],
+    "Ambessa": [
+      {
+        "region": "Noxus",
+        "lane": "Toplane"
+      }
+    ],
+    "Amumu": [
+      {
+        "region": "Shurima",
+        "lane": "Jungle"
+      }
+    ],
+    "Anivia": [
+      {
+        "region": "Freljord",
+        "lane": "Midlane"
+      }
+    ],
+    "Annie": [
+      {
+        "region": "?",
+        "lane": "Midlane"
+      }
+    ],
+    "Aphelios": [
+      {
+        "region": "Targon",
+        "lane": "Botlane"
+      }
+    ],
+    "Ashe": [
+      {
+        "region": "Freljord",
+        "lane": "Botlane"
+      },
+      {
+        "region": "Freljord",
+        "lane": "Support"
+      }
+    ],
+    "Aurelion Sol": [
+      {
+        "region": "Targon",
+        "lane": "Midlane"
+      }
+    ],
+    "Aurora": [
+      {
+        "region": "Freljord",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Azir": [
+      {
+        "region": "Shurima",
+        "lane": "Midlane"
+      }
+    ],
+    "Bard": [
+      {
+        "region": "Targon",
+        "lane": "Support"
+      }
+    ],
+    "Bel'Veth": [
+      {
+        "region": "Void",
+        "lane": "Jungle"
+      }
+    ],
+    "Blitzcrank": [
+      {
+        "region": "Piltover",
+        "lane": "Support"
+      }
+    ],
+    "Brand": [
+      {
+        "region": "Freljord",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Freljord",
+        "lane": "Support"
+      }
+    ],
+    "Braum": [
+      {
+        "region": "Freljord",
+        "lane": "Support"
+      }
+    ],
+    "Briar": [
+      {
+        "region": "Noxus",
+        "lane": "Jungle"
+      }
+    ],
+    "Caitlyn": [
+      {
+        "region": "Piltover",
+        "lane": "Botlane"
+      }
+    ],
+    "Camille": [
+      {
+        "region": "Piltover",
+        "lane": "Toplane"
+      }
+    ],
+    "Cassiopeia": [
+      {
+        "region": "Noxus",
+        "lane": "Midlane"
+      }
+    ],
+    "Cho'Gath": [
+      {
+        "region": "Void",
+        "lane": "Toplane"
+      }
+    ],
+    "Corki": [
+      {
+        "region": "BandleCity",
+        "lane": "Botlane"
+      }
+    ],
+    "Darius": [
+      {
+        "region": "Noxus",
+        "lane": "Toplane"
+      }
+    ],
+    "Diana": [
+      {
+        "region": "Targon",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Targon",
+        "lane": "Midlane"
+      }
+    ],
+    "Dr. Mundo": [
+      {
+        "region": "Zaun",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Zaun",
+        "lane": "Jungle"
+      }
+    ],
+    "Draven": [
+      {
+        "region": "Noxus",
+        "lane": "Botlane"
+      }
+    ],
+    "Ekko": [
+      {
+        "region": "Zaun",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Zaun",
+        "lane": "Midlane"
+      }
+    ],
+    "Elise": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Jungle"
+      }
+    ],
+    "Evelynn": [
+      {
+        "region": "?",
+        "lane": "Jungle"
+      }
+    ],
+    "Ezreal": [
+      {
+        "region": "Piltover",
+        "lane": "Botlane"
+      }
+    ],
+    "Fiddlesticks": [
+      {
+        "region": "?",
+        "lane": "Jungle"
+      }
+    ],
+    "Fiora": [
+      {
+        "region": "Demacia",
+        "lane": "Toplane"
+      }
+    ],
+    "Fizz": [
+      {
+        "region": "Bilgewater",
+        "lane": "Midlane"
+      }
+    ],
+    "Galio": [
+      {
+        "region": "Demacia",
+        "lane": "Midlane"
+      }
+    ],
+    "Gangplank": [
+      {
+        "region": "Bilgewater",
+        "lane": "Toplane"
+      }
+    ],
+    "Garen": [
+      {
+        "region": "Demacia",
+        "lane": "Toplane"
+      }
+    ],
+    "Gnar": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Gragas": [
+      {
+        "region": "Freljord",
+        "lane": "Jungle"
+      }
+    ],
+    "Graves": [
+      {
+        "region": "Bilgewater",
+        "lane": "Jungle"
+      }
+    ],
+    "Gwen": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Toplane"
+      }
+    ],
+    "Hecarim": [
+      {
+        "region": "Bilgewater",
+        "lane": "Jungle"
+      }
+    ],
+    "Heimerdinger": [
+      {
+        "region": "Piltover",
+        "lane": "Toplane"
+      }
+    ],
+    "Hwei": [
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Support"
+      }
+    ],
+    "Illaoi": [
+      {
+        "region": "Bilgewater",
+        "lane": "Toplane"
+      }
+    ],
+    "Irelia": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      }
+    ],
+    "Ivern": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Janna": [
+      {
+        "region": "Zaun",
+        "lane": "Support"
+      }
+    ],
+    "Jarvan IV": [
+      {
+        "region": "Demacia",
+        "lane": "Jungle"
+      }
+    ],
+    "Jax": [
+      {
+        "region": "Shurima",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Shurima",
+        "lane": "Jungle"
+      }
+    ],
+    "Jayce": [
+      {
+        "region": "Piltover",
+        "lane": "Toplane"
+      }
+    ],
+    "Jhin": [
+      {
+        "region": "Ionia",
+        "lane": "Botlane"
+      }
+    ],
+    "Jinx": [
+      {
+        "region": "Zaun",
+        "lane": "Botlane"
+      }
+    ],
+    "K'Sante": [
+      {
+        "region": "Shurima",
+        "lane": "Toplane"
+      }
+    ],
+    "Kai'Sa": [
+      {
+        "region": "Void",
+        "lane": "Botlane"
+      }
+    ],
+    "Kalista": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Botlane"
+      }
+    ],
+    "Karma": [
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Support"
+      }
+    ],
+    "Karthus": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Jungle"
+      }
+    ],
+    "Kassadin": [
+      {
+        "region": "Void",
+        "lane": "Midlane"
+      }
+    ],
+    "Katarina": [
+      {
+        "region": "Noxus",
+        "lane": "Midlane"
+      }
+    ],
+    "Kayle": [
+      {
+        "region": "Demacia",
+        "lane": "Toplane"
+      }
+    ],
+    "Kayn": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Kennen": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      }
+    ],
+    "Kha'Zix": [
+      {
+        "region": "Void",
+        "lane": "Jungle"
+      }
+    ],
+    "Kindred": [
+      {
+        "region": "?",
+        "lane": "Jungle"
+      }
+    ],
+    "Kled": [
+      {
+        "region": "Noxus",
+        "lane": "Toplane"
+      }
+    ],
+    "Kog'Maw": [
+      {
+        "region": "Void",
+        "lane": "Botlane"
+      }
+    ],
+    "LeBlanc": [
+      {
+        "region": "Noxus",
+        "lane": "Midlane"
+      }
+    ],
+    "Lee Sin": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Leona": [
+      {
+        "region": "Targon",
+        "lane": "Support"
+      }
+    ],
+    "Lillia": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Lissandra": [
+      {
+        "region": "Freljord",
+        "lane": "Midlane"
+      }
+    ],
+    "Locke": [
+      {
+        "region": "Demacia",
+        "lane": "Midlane"
+      }
+    ],
+    "Lucian": [
+      {
+        "region": "Demacia",
+        "lane": "Botlane"
+      }
+    ],
+    "Lulu": [
+      {
+        "region": "BandleCity",
+        "lane": "Support"
+      }
+    ],
+    "Lux": [
+      {
+        "region": "Demacia",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Demacia",
+        "lane": "Support"
+      }
+    ],
+    "Malphite": [
+      {
+        "region": "Ixtal",
+        "lane": "Toplane"
+      }
+    ],
+    "Malzahar": [
+      {
+        "region": "Void",
+        "lane": "Midlane"
+      }
+    ],
+    "Maokai": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Support"
+      }
+    ],
+    "Master Yi": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Mel": [
+      {
+        "region": "Noxus",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Noxus",
+        "lane": "Support"
+      }
+    ],
+    "Milio": [
+      {
+        "region": "Ixtal",
+        "lane": "Support"
+      }
+    ],
+    "Miss Fortune": [
+      {
+        "region": "Bilgewater",
+        "lane": "Botlane"
+      }
+    ],
+    "Mordekaiser": [
+      {
+        "region": "Noxus",
+        "lane": "Toplane"
+      }
+    ],
+    "Morgana": [
+      {
+        "region": "Demacia",
+        "lane": "Support"
+      },
+      {
+        "region": "Demacia",
+        "lane": "Midlane"
+      }
+    ],
+    "Naafiri": [
+      {
+        "region": "Darkin",
+        "lane": "Midlane"
+      }
+    ],
+    "Nami": [
+      {
+        "region": "Bilgewater",
+        "lane": "Support"
+      }
+    ],
+    "Nasus": [
+      {
+        "region": "Shurima",
+        "lane": "Toplane"
+      }
+    ],
+    "Nautilus": [
+      {
+        "region": "Bilgewater",
+        "lane": "Support"
+      }
+    ],
+    "Neeko": [
+      {
+        "region": "Ixtal",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Ixtal",
+        "lane": "Support"
+      }
+    ],
+    "Nidalee": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Nilah": [
+      {
+        "region": "Bilgewater",
+        "lane": "Botlane"
+      }
+    ],
+    "Nocturne": [
+      {
+        "region": "?",
+        "lane": "Jungle"
+      }
+    ],
+    "Nunu & Willump": [
+      {
+        "region": "Freljord",
+        "lane": "Jungle"
+      }
+    ],
+    "Olaf": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Orianna": [
+      {
+        "region": "Piltover",
+        "lane": "Midlane"
+      }
+    ],
+    "Ornn": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Pantheon": [
+      {
+        "region": "Targon",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Targon",
+        "lane": "Support"
+      }
+    ],
+    "Poppy": [
+      {
+        "region": "Demacia",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Demacia",
+        "lane": "Jungle"
+      }
+    ],
+    "Pyke": [
+      {
+        "region": "Bilgewater",
+        "lane": "Support"
+      }
+    ],
+    "Qiyana": [
+      {
+        "region": "Ixtal",
+        "lane": "Midlane"
+      }
+    ],
+    "Quinn": [
+      {
+        "region": "Demacia",
+        "lane": "Toplane"
+      }
+    ],
+    "Rakan": [
+      {
+        "region": "Ionia",
+        "lane": "Support"
+      }
+    ],
+    "Rammus": [
+      {
+        "region": "Shurima",
+        "lane": "Jungle"
+      }
+    ],
+    "Rek'Sai": [
+      {
+        "region": "Void",
+        "lane": "Jungle"
+      }
+    ],
+    "Rell": [
+      {
+        "region": "Noxus",
+        "lane": "Support"
+      }
+    ],
+    "Renata Glasc": [
+      {
+        "region": "Zaun",
+        "lane": "Support"
+      }
+    ],
+    "Renekton": [
+      {
+        "region": "Shurima",
+        "lane": "Toplane"
+      }
+    ],
+    "Rengar": [
+      {
+        "region": "Ixtal",
+        "lane": "Jungle"
+      }
+    ],
+    "Rhaast": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Darkin",
+        "lane": "Jungle"
+      }
+    ],
+    "Riven": [
+      {
+        "region": "Noxus",
+        "lane": "Toplane"
+      }
+    ],
+    "Rumble": [
+      {
+        "region": "BandleCity",
+        "lane": "Toplane"
+      }
+    ],
+    "Ryze": [
+      {
+        "region": "?",
+        "lane": "Midlane"
+      }
+    ],
+    "Samira": [
+      {
+        "region": "Noxus",
+        "lane": "Botlane"
+      }
+    ],
+    "Sejuani": [
+      {
+        "region": "Freljord",
+        "lane": "Jungle"
+      }
+    ],
+    "Senna": [
+      {
+        "region": "?",
+        "lane": "Botlane"
+      },
+      {
+        "region": "?",
+        "lane": "Support"
+      }
+    ],
+    "Seraphine": [
+      {
+        "region": "Piltover",
+        "lane": "Botlane"
+      },
+      {
+        "region": "Piltover",
+        "lane": "Support"
+      }
+    ],
+    "Sett": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      }
+    ],
+    "Shaco": [
+      {
+        "region": "?",
+        "lane": "Jungle"
+      }
+    ],
+    "Shen": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      }
+    ],
+    "Shyvana": [
+      {
+        "region": "Demacia",
+        "lane": "Jungle"
+      }
+    ],
+    "Singed": [
+      {
+        "region": "Zaun",
+        "lane": "Toplane"
+      }
+    ],
+    "Sion": [
+      {
+        "region": "Noxus",
+        "lane": "Toplane"
+      }
+    ],
+    "Sivir": [
+      {
+        "region": "Shurima",
+        "lane": "Botlane"
+      }
+    ],
+    "Skarner": [
+      {
+        "region": "Ixtal",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Ixtal",
+        "lane": "Toplane"
+      }
+    ],
+    "Smolder": [
+      {
+        "region": "?",
+        "lane": "Botlane"
+      }
+    ],
+    "Sona": [
+      {
+        "region": "Demacia",
+        "lane": "Support"
+      }
+    ],
+    "Soraka": [
+      {
+        "region": "Targon",
+        "lane": "Support"
+      }
+    ],
+    "Swain": [
+      {
+        "region": "Noxus",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Noxus",
+        "lane": "Support"
+      }
+    ],
+    "Sylas": [
+      {
+        "region": "Demacia",
+        "lane": "Midlane"
+      }
+    ],
+    "Syndra": [
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      }
+    ],
+    "Tahm Kench": [
+      {
+        "region": "Bilgewater",
+        "lane": "Toplane"
+      }
+    ],
+    "Taliyah": [
+      {
+        "region": "Shurima",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Shurima",
+        "lane": "Midlane"
+      }
+    ],
+    "Talon": [
+      {
+        "region": "Noxus",
+        "lane": "Jungle"
+      }
+    ],
+    "Taric": [
+      {
+        "region": "Targon",
+        "lane": "Support"
+      }
+    ],
+    "Teemo": [
+      {
+        "region": "BandleCity",
+        "lane": "Toplane"
+      }
+    ],
+    "Thresh": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Support"
+      }
+    ],
+    "Tristana": [
+      {
+        "region": "BandleCity",
+        "lane": "Botlane"
+      }
+    ],
+    "Trundle": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Tryndamere": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Twisted Fate": [
+      {
+        "region": "Bilgewater",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Bilgewater",
+        "lane": "Botlane"
+      }
+    ],
+    "Twitch": [
+      {
+        "region": "Zaun",
+        "lane": "Botlane"
+      }
+    ],
+    "Udyr": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Freljord",
+        "lane": "Jungle"
+      }
+    ],
+    "Urgot": [
+      {
+        "region": "Zaun",
+        "lane": "Toplane"
+      }
+    ],
+    "Varus": [
+      {
+        "region": "Darkin",
+        "lane": "Botlane"
+      }
+    ],
+    "Vayne": [
+      {
+        "region": "Demacia",
+        "lane": "Botlane"
+      }
+    ],
+    "Veigar": [
+      {
+        "region": "BandleCity",
+        "lane": "Midlane"
+      }
+    ],
+    "Vel'Koz": [
+      {
+        "region": "Void",
+        "lane": "Support"
+      }
+    ],
+    "Vex": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Midlane"
+      }
+    ],
+    "Vi": [
+      {
+        "region": "Piltover",
+        "lane": "Jungle"
+      }
+    ],
+    "Viego": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Jungle"
+      }
+    ],
+    "Viktor": [
+      {
+        "region": "Zaun",
+        "lane": "Midlane"
+      }
+    ],
+    "Vladimir": [
+      {
+        "region": "Noxus",
+        "lane": "Midlane"
+      }
+    ],
+    "Volibear": [
+      {
+        "region": "Freljord",
+        "lane": "Toplane"
+      }
+    ],
+    "Warwick": [
+      {
+        "region": "Zaun",
+        "lane": "Jungle"
+      }
+    ],
+    "Wukong": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      }
+    ],
+    "Xayah": [
+      {
+        "region": "Ionia",
+        "lane": "Botlane"
+      }
+    ],
+    "Xerath": [
+      {
+        "region": "Shurima",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Shurima",
+        "lane": "Support"
+      }
+    ],
+    "Xin Zhao": [
+      {
+        "region": "Demacia",
+        "lane": "Jungle"
+      }
+    ],
+    "Yasuo": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Botlane"
+      }
+    ],
+    "Yone": [
+      {
+        "region": "Ionia",
+        "lane": "Toplane"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      }
+    ],
+    "Yorick": [
+      {
+        "region": "ShadowIsles",
+        "lane": "Toplane"
+      }
+    ],
+    "Yunara": [
+      {
+        "region": "Ionia",
+        "lane": "Botlane"
+      }
+    ],
+    "Yuumi": [
+      {
+        "region": "BandleCity",
+        "lane": "Support"
+      }
+    ],
+    "Zaahen": [
+      {
+        "region": "Darkin",
+        "lane": "Toplane"
+      }
+    ],
+    "Zac": [
+      {
+        "region": "Zaun",
+        "lane": "Jungle"
+      }
+    ],
+    "Zed": [
+      {
+        "region": "Ionia",
+        "lane": "Jungle"
+      },
+      {
+        "region": "Ionia",
+        "lane": "Midlane"
+      }
+    ],
+    "Zeri": [
+      {
+        "region": "Zaun",
+        "lane": "Botlane"
+      }
+    ],
+    "Ziggs": [
+      {
+        "region": "Zaun",
+        "lane": "Botlane"
+      }
+    ],
+    "Zilean": [
+      {
+        "region": "Shurima",
+        "lane": "Support"
+      }
+    ],
+    "Zoe": [
+      {
+        "region": "Targon",
+        "lane": "Midlane"
+      }
+    ],
+    "Zyra": [
+      {
+        "region": "Ixtal",
+        "lane": "Support"
+      }
+    ]
+  }
+}

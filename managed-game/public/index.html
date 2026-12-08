@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f"><meta name="description" content="League of Legends champion trivia on a tic-tac-toe board. Play on one screen, invite a friend, or find an online opponent.">
+<title>TikiTakaLoL · League of Legends Tic-Tac-Toe</title>
+<link rel="icon" href="favicon.ico"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="match.css">
+<script src="online.js" defer></script><script src="script.js" defer></script></head><body>
+<main class="match-layout"><header class="match-title"><p>League of Legends champion trivia</p><h1>TikiTakaLoL</h1><p>Match a champion to a lane and region. Claim three squares in a row to win.</p></header>
+<section class="board-stage" aria-label="Game board"><div class="board-panel"><div id="board" class="board-loading">Loading the board…</div></div><div class="board-tools"><span id="game-status" role="status"></span><button type="button" id="rerollBoardBtn">Reroll board</button></div></section>
+<aside class="online-panel" aria-label="Matchmaking and standings"><h2 class="online-head">Match room</h2>
+<label class="online-mode-toggle"><input type="checkbox" id="online-mode-toggle" disabled> Play online</label>
+<div id="online-options" hidden><label class="field" for="handle">Leaderboard name <small>Optional</small></label><input id="handle" type="text" maxlength="20" placeholder="Play as a guest" autocomplete="off">
+<label class="field" for="match-code-input">Private room code <small>Optional</small></label><input id="match-code-input" type="text" maxlength="32" placeholder="Leave blank for a random match" autocomplete="off">
+<button id="find-match-btn" type="button">Find match</button><button id="invite-btn" type="button">Create friend invite</button><button id="rematch-btn" type="button" hidden>Vote for rematch</button><a id="invite-link" hidden></a></div>
+<div id="online-status" class="online-status" role="status">Two players can share this screen.</div>
+<details id="standings"><summary>Leaderboard</summary><p>Completed random matches between two named players count toward the standings.</p><div id="scores" aria-live="polite"></div><button id="refresh-scores" type="button">Refresh scores</button></details>
+<details><summary>How to play</summary><p>Pick an empty square, name a champion that matches both labels and confirm. A wrong answer passes the turn. A square with no eligible champion is free.</p></details>
+</aside></main><footer class="match-foot">A fan game by Omar Alhassan. League of Legends and its champions belong to Riot Games.</footer>
+<div id="celebration-layer" aria-hidden="true"></div></body></html>

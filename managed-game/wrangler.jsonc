@@ -1,0 +1,7 @@
+{
+  "name":"tikitakalol",
+  "main":"dist/server/index.js",
+  "compatibility_date":"2026-03-01",
+  "build":{"command":"node server/build.mjs"},
+  "d1_databases":[{"binding":"DB","database_name":"tikitakalol-matches","migrations_dir":"drizzle"}]
+}
