@@ -1,4 +1,4 @@
-export const gameURL = process.env.GAME_URL || 'https://omar2300.github.io/tikitakalol/';
+export const gameURL = process.env.GAME_URL || 'https://tikitakalol-live.omaralhassan90-d2a.workers.dev/';
 export const github = 'https://github.com/omar2300';
 
 // Each cover uses project media. The arcade photograph belongs to the home page.

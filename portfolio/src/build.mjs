@@ -5,7 +5,7 @@ import { projects, gameURL, github } from './projects.mjs';
 
 const checkout = fileURLToPath(new URL('../',import.meta.url));
 const dist = existsSync(path.join(checkout,'media')) ? checkout : path.join(checkout,'dist');
-const origin = (process.env.PORTFOLIO_URL || 'https://omar2300.github.io/tikitakalol/portfolio').replace(/\/$/,'');
+const origin = (process.env.PORTFOLIO_URL || 'https://omar-alhassan-games.omaralhassan90-d2a.workers.dev').replace(/\/$/,'');
 const escape = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const homeTitle = 'Omar Alhassan — Games & interactive work';
 const homeIntro = 'Game developer in Copenhagen. A collection of playable games, movement prototypes, and experiments in how things feel.';
